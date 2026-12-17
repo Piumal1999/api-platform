@@ -684,3 +684,13 @@ scenarios:
       refs:
         - feature: suites/it/features/apiportal/subscriptions/subscription_plan_upgrade.feature
           scenario: "Saving the limits of a plan stored before plan conditions moves it to conditions and keeps its other rows"
+  - id: APIP-060
+    title: "Several named subscriptions per API and plan: each has its own token, and its name can be changed or cleared"
+    priority: P1
+    ui:
+      status: planned
+    it:
+      status: automated
+      refs:
+        - feature: suites/it/features/apiportal/subscriptions/subscriptions.feature
+          scenario: "A developer holds several named subscriptions to one API and plan, and renames them"
